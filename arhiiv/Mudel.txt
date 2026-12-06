@@ -1,0 +1,29 @@
+
+**Tänane WOTD**
+Mudel - Nimisõna/Noun
+*mudel, mudeli, mudelit; mudelid, mudelite, mudeleid*
+
+**Tähendused/Meanings:**
+:flag_ee: **1.** uuritava keerulise objekti või nähtuse lihtsustatud (kolmemõõtmeline) kujutis või selle seoste matemaatiline kirjeldus
+:flag_ee: **3.** teatud standardiks, eeskujuks, võrdlusaluseks olev esinemisvorm, korraldusviis, toimimismall vms
+:flag_ee: **4.** sõiduki, masina vms konstruktsiooni tüüp,riietuseseme vm disaini tüüp,teatud tüüpi masin või sõiduk, mida firma teeb
+:flag_ee: **5.** skulptuuri savist, vahast, kipsist vm materjalist kavand, mille järgi kuju raiutakse kivvi, valatakse metalli või vormistatakse muus materjalis
+:flag_ee: **6.** millegi, eriti sõiduki vähendatud koopia,väike koopia millestki, näiteks hoonest, sõidukist või masinast
+:flag_gb: **1.** a simplified representation of a complex object or phenomenon under study, or a mathematical description of its relationships
+:flag_gb: **2.** an analogy that represents the nature of a complex phenomenon or something else
+:flag_gb: **3.** a form of presentation, method of organisation, operating model, etc.
+:flag_gb: **4.** type of construction of a vehicle, machine, etc., type of design of a garment, etc., certain type of machine or vehicle made by a company
+:flag_gb: **5.** a model of a sculpture made of clay, wax, plaster or other material, according to which the figure is carved or cast
+:flag_gb: **6.** a reduced-scale copy of something, especially a vehicle; a small copy of something, such as a building, vehicle or machine.
+
+**Näited/Examples:**
+● Põhjamaade heaoluriigi mudel. ||The Nordic welfare state model.||
+● Peremudel. ||Family model.||
+● Telefonimudel. ||Phone model.||
+● Lennumasina mudel mõõdus 1 : 36. ||Aircraft model in 1:36 scale.||
+● Ta kogub lennukite mudeleid. ||He collects model aeroplanes.||
+
+**Sõnaveeb:**
+<https://sonaveeb.ee/search/unif/dlall/dsall/Mudel/1/est>
+
+Palun öelge mulle, kui mõni tähendus puudub või on vale. Kui soovite kirjutada oma lauset, tehke seda #wotd_writing.
