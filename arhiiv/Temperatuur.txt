@@ -1,0 +1,23 @@
+
+**Tänane WOTD**
+Temperatuur - Nimisõna/Noun
+*temperatuur, temperatuuri, temperatuuri; temperatuurid, temperatuuride, temperatuure/temperatuurisid*
+
+**Tähendused/Meanings:**
+🇪🇪 **1.** keha, aine või keskkonna soojuse määr, mida hrl väljendatakse kraadides,vastav füüsikaline suurus,keha, aine või keskkonna soojuse aste
+🇪🇪 **2.** (masinõppes, keelemudelite puhul:) suurus, mis kontrollib väljundite juhuslikkust või loomingulisust, võimaldades kasutajatel kohandada mudeli käitumist erinevateks ülesanneteks
+🇬🇧 **1.** the degree of heat of a body, substance or environment, usually expressed in degrees; the corresponding physical quantity; the degree of heat of a body, substance or environment.
+🇬🇧 **2.** (in machine learning, for language models) a parameter that controls the randomness or creativity of outputs, allowing users to adjust the model's behaviour for different tasks
+
+**Näited/Examples:**
+● Päeval temperatuur tõusis, aga päikese loojudes langes. ||The temperature rose during the day, but fell at sunset.||
+● Olin sattunud haigevoodisse kerge külmetusega, temperatuur ligi 38. ||I had been confined to bed with a mild cold, with a temperature of almost 38 degrees Celsius.||
+● Maksimumtemperatuur. ||Maximum temperature.||
+● Miinimumtemperatuur. ||Minimum temperature.||
+● Vesi hakkab keema 100-kraadisel temperatuuril. ||Water starts to boil at 100 degrees Celsius.||
+● Ööpäeva keskmine temperatuur on 15 °C. ||The average daily temperature is 15°C.||
+
+**Sõnaveeb:**
+<https://sonaveeb.ee/search/unif/dlall/dsall/Temperatuur/1/est>
+
+Palun öelge mulle, kui mõni tähendus puudub või on vale. Kui soovite kirjutada oma lauset, tehke seda #wotd_writing.

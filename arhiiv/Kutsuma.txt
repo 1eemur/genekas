@@ -4,28 +4,24 @@ Kutsuma - Tegusõna/Verb
 *kutsuma, kutsuda; kutsub, kutsus; kutsunud, kutsutud*
 
 **Tähendused/Meanings:**
-🇪🇪 **1.** tegema ettepanekut või korraldust tulla kuhugi, millestki osa võtma või midagi tegema,paluma, et keegi kuhugi tuleks või milleski osaleks
-🇪🇪 **2.** millelegi õhutama, midagi tegema ergutama
-🇪🇪 **3.** ahvatlema, vastupandamatult meelitama,kaasa või ligi tõmbama
-🇪🇪 **4.** loomi või linde mingi häälitsuse või hüüdega kohale hõikama, juurde meelitama
-🇪🇪 **5.** (helide kohta:) millekski märku, signaali andma
-🇪🇪 **6.** kellegi või millegi kohta teatavat nime või nimetust kasutama,kellekski, millekski või mingisuguseks pidama,kellegi või millegi kohta mingit nime või nimetust kasutama
-🇬🇧 **1.** make a suggestion or order to come somewhere to participate or do something,to ask someone to come somewhere or participate in something
-🇬🇧 **2.** incite something, encourage something to do
-🇬🇧 **3.** tempt, irresistibly attract, entice or attract
-🇬🇧 **4.** to call out animals or birds with some sort of vocalization or shouting, to attract more
-🇬🇧 **5.** (for sounds) something to signal
-🇬🇧 **6.** to use a certain name or designation for someone or something
+:flag_ee: **1.** tegema ettepanekut või korraldust tulla kuhugi, millestki osa võtma või midagi tegema,paluma, et keegi kuhugi tuleks või milleski osaleks
+:flag_ee: **2.** millelegi õhutama, midagi tegema ergutama
+:flag_ee: **3.** ahvatlema, vastupandamatult meelitama,kaasa või ligi tõmbama
+:flag_ee: **4.** loomi või linde mingi häälitsuse või hüüdega kohale hõikama, juurde meelitama
+:flag_ee: **5.** (helide kohta:) millekski märku, signaali andma
+:flag_ee: **6.** kellegi või millegi kohta teatavat nime või nimetust kasutama,kellekski, millekski või mingisuguseks pidama,kellegi või millegi kohta mingit nime või nimetust kasutama
+:flag_gb: **1.** make a suggestion or order to come somewhere to participate or do something, to ask someone to come somewhere or participate in something
+:flag_gb: **2.** incite something, encourage something to do
+:flag_gb: **3.** tempt, irresistibly attract, entice or attract
+:flag_gb: **4.** to call out animals or birds with some sort of vocalization or shouting, to attract more
+:flag_gb: **5.** (for sounds) something to signal
+:flag_gb: **6.** to use a certain name or designation for someone or something
 
 **Näited/Examples:**
 ● Avariipaigale kutsuti kiirabi. ||An ambulance was called to the scene of the accident.||
-● Liiga kõva muusika pärast kutsusid naabrid politsei. ||The neighbors called the police because the music was too loud.||
 ● Kutsusin sünnipäevale kümme inimest. ||I invited ten people to the birthday party.||
 ● Sõber kutsus mind külla. ||A friend invited me to visit.||
-● Kakluse pärast kutsuti vanemad kooli. ||Because of the fight, the parents were called to school.||
-● Washington kutsus toetama demokraatlikult valitud valitsusi. ||Washington called for support for democratically-elected governments.||
 ● „Kiiss-kiiss!” kutsusin kassi. ||“Puss-puss!” I called the cat.||
-● Kutsusin koera enda juurde. ||I called the dog to come to me.||
 ● Telefon kutsus ja kutsus, aga keegi ei vastanud. ||The phone called and called, but no one answered.||
 ● Lühikese kasvu tõttu kutsuti teda sageli Väikeseks Tomiks. ||Because of his short stature, he was often called Little Tom.||
 
